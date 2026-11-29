@@ -18,9 +18,9 @@ A beer-discovery and tasting app with recommendations, beer details, ratings, re
 
 A responsive portfolio website for custom classic Mercedes builds, with service pages, a project gallery, category filters, and event highlights.
 
-### VitaSens · Private
+### [VitaSense](https://github.com/wSBMichalee/vitasens) · Flutter, Supabase
 
-A private project.
+A personalized mobile product with AI-assisted features, built with Flutter and Supabase.
 
 ## How I build
 

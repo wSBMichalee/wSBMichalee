@@ -12,7 +12,7 @@ Software developer building mobile and web products, from user-facing flows to b
 
 ### [BrewDNA](https://github.com/wSBMichalee/BrewDNA)
 
-A beer discovery and tasting app built with Flutter and Supabase. Explore beers, scan labels, save reviews, and build a personal taste profile.
+A Flutter and Supabase beer-discovery app with recommendations, beer details, ratings, reviews, a taste profile, and a brewery map. Label recognition and parts of tasting-history persistence are still in progress.
 
 ## How I build
 

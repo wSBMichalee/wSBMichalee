@@ -18,10 +18,6 @@ A beer-discovery and tasting app with recommendations, beer details, ratings, re
 
 A responsive portfolio website for custom classic Mercedes builds, with service pages, a project gallery, category filters, and event highlights.
 
-### [Intecion](https://github.com/wSBMichalee/Intecion) · Next.js, TypeScript
-
-A multi-page marketing and IT website prototype with service pages, reusable sections, a portfolio, and motion-driven interactions. It is a work in progress; several planned pages and content sections still need implementation.
-
 ### [EcoGenica UK](https://github.com/wSBMichalee/ecogenica_uk) · Next.js, Payload CMS, PostgreSQL
 
 A localized product website with CMS-managed pages, reusable content blocks, product-focused landing pages, and an editorial blog. The repository includes SEO and test configuration.

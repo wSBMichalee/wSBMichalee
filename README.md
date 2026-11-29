@@ -18,9 +18,9 @@ A beer-discovery and tasting app with recommendations, beer details, ratings, re
 
 A responsive portfolio website for custom classic Mercedes builds, with service pages, a project gallery, category filters, and event highlights.
 
-### [Klimat-24](https://github.com/wSBMichalee/klimat) · Next.js, TypeScript
+### [Intecion](https://github.com/wSBMichalee/Intecion) · Next.js, TypeScript
 
-An HVAC website prototype covering service pages, a product catalogue, comparison and cart flows, a cost calculator, and quote requests. Product content and some transactional integrations still need final review.
+A multi-page marketing and IT website prototype with service pages, reusable sections, a portfolio, and motion-driven interactions. It is a work in progress; several planned pages and content sections still need implementation.
 
 ### Cross-platform mobile product · Flutter, Supabase
 

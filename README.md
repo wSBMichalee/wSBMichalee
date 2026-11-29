@@ -18,19 +18,9 @@ A beer-discovery and tasting app with recommendations, beer details, ratings, re
 
 A responsive portfolio website for custom classic Mercedes builds, with service pages, a project gallery, category filters, and event highlights.
 
-### [EcoGenica UK](https://github.com/wSBMichalee/ecogenica_uk) · Next.js, Payload CMS, PostgreSQL
+### VitaSens · Private
 
-A localized product website with CMS-managed pages, reusable content blocks, product-focused landing pages, and an editorial blog. The repository includes SEO and test configuration.
-
-### Cross-platform mobile product · Flutter, Supabase
-
-A mobile product built around onboarding, account flows, personalized experiences, image-based interactions, notifications, and subscription flows. The work spans Flutter UI, app architecture, and server-backed features, with careful handling of user data.
-
-### Data-rich web platform · Next.js, Payload CMS, PostgreSQL
-
-A full-stack platform for structured data workflows, imports, and background processing. The work includes admin experiences, resilient jobs, safe database migrations, and isolated performance-test data.
-
-*The final two projects are summarized from private repositories; their names and source code are not shared here.*
+A private project.
 
 ## How I build
 

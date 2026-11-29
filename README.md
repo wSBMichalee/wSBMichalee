@@ -22,6 +22,10 @@ A responsive portfolio website for custom classic Mercedes builds, with service 
 
 A multi-page marketing and IT website prototype with service pages, reusable sections, a portfolio, and motion-driven interactions. It is a work in progress; several planned pages and content sections still need implementation.
 
+### [EcoGenica UK](https://github.com/wSBMichalee/ecogenica_uk) · Next.js, Payload CMS, PostgreSQL
+
+A localized product website with CMS-managed pages, reusable content blocks, product-focused landing pages, and an editorial blog. The repository includes SEO and test configuration.
+
 ### Cross-platform mobile product · Flutter, Supabase
 
 A mobile product built around onboarding, account flows, personalized experiences, image-based interactions, notifications, and subscription flows. The work spans Flutter UI, app architecture, and server-backed features, with careful handling of user data.
